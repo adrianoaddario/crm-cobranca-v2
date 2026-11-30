@@ -1,0 +1,9 @@
+node_modules/
+data/*.db
+data/*.db-*
+data/demo/
+# Planilhas reais contêm dados pessoais (CPF, e-mail): nunca versionar.
+*.xlsx
+*.xls
+!test/fixtures/*.xlsx
+.env

@@ -1,0 +1,19 @@
+{
+  "name": "crm-cobranca-v2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CRM de cobrança acadêmica: fila por polo, débitos por matrícula e acompanhamento.",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "demo": "node --disable-warning=ExperimentalWarning scripts/seed-demo.js",
+    "demo:xlsx": "node --disable-warning=ExperimentalWarning scripts/gen-demo-xlsx.js",
+    "user:add": "node --disable-warning=ExperimentalWarning scripts/user-add.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "xlsx": "^0.18.5"
+  }
+}
